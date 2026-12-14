@@ -1,0 +1,6 @@
+{
+  "name": "Reelmark",
+  "description": "Captivate crowds with snackable reels — short-form product video creator marketplace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
